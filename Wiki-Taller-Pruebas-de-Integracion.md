@@ -9,7 +9,7 @@
 - **Dominio:** Registraduría electoral — gestión del padrón de votantes.
 - **Propósito del sistema:** Registrar personas como votantes válidos, aplicando reglas de negocio: la persona debe estar viva, ser mayor de edad (18+) y no estar duplicada en el sistema.
 - **Miembros del equipo:**
-  - Esteban Sequeda — estebansequeda1@gmail.com
+  - Carlos Andres Diaz - Manuel David Carreño - Maria Jose Palomino
 
 ---
 
