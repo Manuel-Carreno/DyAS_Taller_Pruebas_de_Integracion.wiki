@@ -1,7 +1,4 @@
 # Taller Pruebas de Integración — Registraduría
-
-> Toda la documentación del taller se entrega en el **Wiki del repositorio**. No se requiere PDF; el Wiki es la entrega oficial.
-
 ---
 
 ## Inicio
